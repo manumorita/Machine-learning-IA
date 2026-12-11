@@ -36,5 +36,3 @@ En JupyterLab, abre [redes_neuronales.ipynb](redes_neuronales.ipynb) o [arboles_
 Ambos notebooks usan las mismas celdas de preparación. La partición 80/20 usa `random_state=42` y se estratifica por `Depression` para conservar aproximadamente la proporción de las dos clases. `StandardScaler` estandariza los tres atributos numéricos y `OneHotEncoder` representa los cinco atributos categóricos. Ambos aprenden sus parámetros con entrenamiento. Sobre prueba se aplica únicamente `transform`.
 
 El CSV contiene 292 filas que repiten los valores de una fila anterior. Se conservaron los 27.901 registros del enunciado. Como el archivo carece de identificadores de estudiantes, la partición separa filas del CSV.
-
-La Persona 2 continúa desde el punto 4 de redes y la Persona 3 desde el punto 4 de árboles. Para comparar los modelos, reutilicen las cuatro variables del notebook sin volver a dividir el CSV ni ajustar las transformaciones. La Persona 4 continúa en el punto 7 de cada notebook.
