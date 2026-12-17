@@ -22,7 +22,7 @@ python3 -m venv .venv
 .venv/bin/python -m jupyterlab
 ```
 
-En JupyterLab, abre [redes_neuronales.ipynb](redes_neuronales.ipynb) o [arboles_decision.ipynb](arboles_decision.ipynb) con el kernel `Python 3`. Mantén `depression.csv` junto a los notebooks y ejecuta los puntos 1–3 en orden desde un kernel limpio.
+En JupyterLab, abre [redes_neuronales.ipynb](redes_neuronales.ipynb) o [arboles_decision.ipynb](arboles_decision.ipynb) con el kernel `Python 3`. Mantén `depression.csv` junto a los notebooks y ejecuta los puntos 1–7 en orden. Ejecuta cada notebook desde su propio kernel limpio para que los resultados y las conclusiones se generen con el mismo estado de ejecución.
 
 ## Datos disponibles para los modelos
 
